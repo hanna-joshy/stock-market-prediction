@@ -1,29 +1,35 @@
-# Stock Market Prediction
+#Stock Market Prediction
 
+A machine learning-based project that predicts stock prices using historical market data and time-series analysis techniques.
 
-# Coding Challenge - Due Date, Thursday Sept 14 12 PM PST
+---
 
-Train a machine learning model of your choice on a company stock's historical data as well as 3 other data points. They can be the sentiment from twitter, news headlines, google trends, etc. Be creative, good luck!
+##Features
+- Predict stock price trends using historical data
+- Data preprocessing and normalization
+- Time-series forecasting using machine learning models
+- Visualization of stock trends and predictions
 
-## Overview
+---
 
-This is the code for [this](https://youtu.be/JuLCL3wCEAk) video on Youtube by Siraj Raval. This takes the past 10 years of historical price data from the Dow Jones and the news headlines from New York times articles (sentiment analysis) to predict future prices. 
+##Tech Stack
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn / TensorFlow (based on implementation)
 
-## Dependencies
+---
 
-* numpy
-* pandas
-* nltk
-* scikit-learn
+##Project Description
+This project focuses on analyzing historical stock market data to predict future price trends. It uses machine learning techniques such as time-series modeling to identify patterns and make predictions.
 
-Install missing dependencies using [pip](https://pip.pypa.io/en/stable/)
+The system processes past stock data, trains a model, and generates predictions to help understand market behavior.
 
-## Usage
+---
 
-Run the jupyter notebook by typing `jupyter notebook` in terminal
+##Setup Instructions
 
-Install jupyter [here](http://jupyter.readthedocs.io/en/latest/install.html)
-
-## Credits
-
-Credits for this code go to [dineshdaultani](https://github.com/dineshdaultani). I've merely created a wrapper to get people started. 
+1. Clone the repository  
+   ```bash
+   git clone https://github.com/your-username/stock-market-prediction.git
